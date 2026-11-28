@@ -8,6 +8,15 @@
     },
     {
       "path": "./apps/react-monorepo-app"
+    },
+    {
+      "path": "./sample-app-e2e"
+    },
+    {
+      "path": "./sample-app"
+    },
+    {
+      "path": "./shared-ui"
     }
   ]
 }
